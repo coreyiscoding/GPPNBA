@@ -1,0 +1,5 @@
+{
+  "name": "ParlayPrep NBA",
+  "description": "NBA player stat dashboard for identifying hot streaks and high EV betting opportunities by comparing Season, L10, and L5 averages.",
+  "requestFramePermissions": []
+}
